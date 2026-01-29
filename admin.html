@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Paw Signal – Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Paw Signal – Admin</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#queue">New Signals</a>
+    </nav>
+  </header>
+
+  <main id="queue">
+    <section class="card">
+      <h2>New signals waiting for interpretation</h2>
+      <ul id="admin-signal-list" class="signal-list">
+      </ul>
+    </section>
+
+    <section class="card" id="admin-detail" style="display:none;">
+      <h2>Interpret signal</h2>
+      <div id="admin-media"></div>
+      <p><strong>Owner note:</strong> <span id="admin-owner-note"></span></p>
+
+      <form id="admin-interpret-form">
+        <label>
+          Likely meaning
+          <textarea id="admin-likely-meaning" required></textarea>
+        </label>
+        <label>
+          Possible causes
+          <textarea id="admin-possible-causes"></textarea>
+        </label>
+        <label>
+          Recommended actions
+          <textarea id="admin-recommended-actions"></textarea>
+        </label>
+        <label>
+          Tags (comma separated)
+          <input id="admin-tags" type="text" placeholder="e.g. evening, pacing, door-scratching" />
+        </label>
+        <button type="submit" class="btn">Save interpretation</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <small>Admin view – demo only.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

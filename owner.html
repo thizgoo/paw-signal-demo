@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Paw Signal – Owner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Paw Signal – Owner</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#guide">Signal Guide</a>
+    </nav>
+  </header>
+
+  <main id="dashboard">
+    <section class="card">
+      <h2>Log a new signal</h2>
+      <form id="owner-upload-form">
+        <label>
+          Pet behavior description
+          <textarea id="owner-note" required placeholder="What is your pet doing right now?"></textarea>
+        </label>
+
+        <label>
+          Photo / video (URL for this demo)
+          <input id="media-url" type="url" placeholder="Paste an image/video URL" required />
+        </label>
+
+        <button type="submit" class="btn">Save signal</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Your recent signals</h2>
+      <ul id="owner-signal-list" class="signal-list">
+      </ul>
+    </section>
+
+    <section id="guide" class="card">
+      <h2>Personalized Signal Guide</h2>
+      <p>Groups of behaviors and what they usually mean for your pet.</p>
+      <ul id="owner-guide-list" c

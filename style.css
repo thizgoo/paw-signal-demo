@@ -1,0 +1,118 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0;
+  background: #f5f5f7;
+  color: #222;
+}
+
+header {
+  background: #3b4a7a;
+  color: white;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+header nav a {
+  color: #e0e4ff;
+  margin-left: 1rem;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+main {
+  max-width: 900px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.buttons {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff7f50;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn.secondary {
+  background: #3b4a7a;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+}
+
+input, textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.4rem;
+  margin-top: 0.25rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+}
+
+textarea {
+  min-height: 70px;
+}
+
+.signal-list,
+.guide-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.signal-item {
+  border-bottom: 1px solid #eee;
+  padding: 0.5rem 0;
+}
+
+.signal-item:last-child {
+  border-bottom: none;
+}
+
+.signal-item button {
+  margin-top: 0.25rem;
+}
+
+.thumb {
+  max-width: 100px;
+  max-height: 80px;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #555;
+  margin: 1rem 0 2rem;
+}
